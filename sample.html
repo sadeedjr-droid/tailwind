@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+     <nav class="bg-white p-4 shadow">
+
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center">
+
+            <h1 class="text-2xl font-bold text-black-600">
+                <i class="fa-solid fa-mug-hot text-amber-900 "></i>The coffee house
+            </h1>
+            <input type="checkbox" id="menu" class="peer sr-only">
+
+            <label for="menu" class="lg:hidden text-3xl cursor pointer">
+                ☰
+            </label>
+
+            <div class="hidden peer-checked:flex lg:flex flex-col md:flex-row  w-full md:w-auto gap-6 mt-4 md:mt-0 ">
+                <a href="#" class="bg-amber-800 text-grey-600 px-3 py-2 rounded">Home</a>
+                <a href="#" class=" text-grey-600 px-5 py-2 rounded">About</a>
+                <a href="#" class="hover:text-grey-600 px-5 py-2">Menu</a>
+                <a href="#" class="hover:text-grey-600 px-5 py-2">Gallery</a>
+                <a href="#" class="hover:text-grey-600 px-5 py-2">Contact</a>
+
+                <button class="bg-amber-800 text-black px-2 py-2 rounded hover:bg-amber-900">
+                    Order now
+                </button>
+            </div>
+            
+            
+
+
+        </div>
+
+    </nav>
+    <section class="w-full">
+        <div class=" h-[400px] w-full bg-[url(thecofeehouse.jpg)] bg-cover bg-center bg-no-repeat"
+        style="background-position: center 30%;">
+
+       <div class="h-full flex items-center px-6 md:px-20">
+
+       <div class="rounded-lg bg-black/60 p-6  max-w-lg">
+
+        <h1 class="text-3xl md:text-4xl font-bold text-white ">
+            Enjoy Fresh Coffee <br>
+            at The Coffee House
+        </h1>
+        <p class="text-white mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing<br> elit. Nemo ab repellat earum at</p>
+        <button class="bg-amber-800 text-white px-4 py-2 rounded hover:bg-amber-900 mt-4">Explore Menu</button>
+       </div>
+       </div>
+    </div>
+    </section>
+    <section class="bg-white py-6">
+     <div class=" max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 ">
+        <div class="flex items-center gap-4">
+        <div class="bg-amber-100 p-4 rounded-full">
+        <i class="fa-solid fa-mug-hot text-amber-900 text-2xl"></i>
+        </div>
+        <div>
+        <h3 class="font-bold text-lg"> Best Cofee</h3>
+        <p class="text-sm text-grey-600">freshly brewed,rich and aromatic.</p>
+        </div>
+     </div>
+
+
+      <div class=" hidden md:block h-14 w-[2px] bg-gray-300"></div>
+    <div class="flex items-center gap-4">
+        <div class="bg-amber-100 p-4 rounded-full">
+        <i class="fa-solid fa-utensils text-amber-900 text-3xl"></i>
+        </div>
+        <div>
+        <h3 class="font-bold text-lg"> Tasty Food</h3>
+        <p class="text-sm text-grey-600">A perfect blend with your coffee.</p>
+        </div>
+    </div>
+
+       <div class="hidden md:block h-14 w-[2px] bg-gray-300"></div>
+    <div class="flex items-center gap-4">
+        <div class="bg-amber-100 p-4 rounded-full">
+        <i class="fa-solid fa-leaf text-amber-900 text-3xl"></i>
+        </div>
+        <div>
+        <h3 class="font-bold text-lg"> Cozy Ambience</h3>
+        <p class="text-sm text-grey-600">Relax,work or catch up with friends.</p>
+        </div>
+    </div>
+     </div>
+    </section>
+
+<section class="bg-amber-50 py-5 ">
+          <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-center items-center gap-12 px-6">
+
+            <div class="w-full md:w-1/2">
+            <img src="coffeehouse.jpg" class=" w-full h-[200px] w-[500px] object-cover rounded-lg" alt="coffehouse">
+          </div>
+
+          <div class="w-full md:w-1/2">
+            <h3 class="text-amber-800 font-bold text-lg"> 
+                About Us
+            </h3>
+            <h2 class="text-3xl font-bold text-grey-800">
+                A Place for Coffee Lovers
+            </h2>
+            <p class="text-grey-700 mt-2">
+                We are passionate about serving high-quality coffee<br>
+                and delicious food in a warm and comfortable space.
+            </p>
+            <button class="bg-amber-800 text-white px-6 py-3 rounded-lg mt-4 hover:bg-amber-900">
+                Learn more
+            </button>
+          </div>
+          </div>
+</section>
+<section class="bg-white py-5">
+         <h3 class="text-3xl font-bold text-grey-900 text-center">
+            Our Popular Menu
+         </h3>
+         <div class="w-[100px] h-[2px] bg-amber-800 mx-auto mb-4 rounded-lg"></div>
+     <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 justify-center items-center gap-6">
+
+
+        <div class="bg-white rounded-xl shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300 overflow-hidden w-full">
+        <img src="Cofeee.jpg" class="h-40 w-full object-cover rounded-lg" alt="coffee">
+
+        <div class="flex justify-between items-center px-4 py-3">
+            <h3 class="font-semibold text-grey-800">
+                Cappuccino
+            </h3>
+            <span class="font-bold text-amber-800">₹160</span>
+        </div>
+
+        </div>
+
+         <div class="bg-white rounded-xl shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300 overflow-hidden w-full">
+        <img src="mocha.jpg" class="h-40 w-full object-cover rounded-lg" alt="coffee">
+
+        <div class="flex justify-between items-center px-4 py-3">
+            <h3 class="font-semibold text-grey-800">
+                Mocha
+            </h3>
+            <span class="font-bold text-amber-800">₹180</span>
+        </div>
+
+        </div>
+
+         <div class="bg-white rounded-xl shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300 overflow-hidden w-full">
+        <img src="croissant.jpg" class="h-40 w-full object-cover rounded-lg" alt="coffee">
+
+        <div class="flex justify-between items-center px-4 py-3">
+            <h3 class="font-semibold text-grey-800">
+                Croissant
+            </h3>
+            <span class="font-bold text-amber-800">₹120</span>
+        </div>
+
+        </div>
+
+
+
+     </div>
+
+
+
+
+
+
+</section>
+
+<section class="bg-amber-900 py-5">
+
+    <div class="max-w-6xl mx-auto px-4 ">
+
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+         <h1 class="text-xl font-bold text-white">
+                <i class="fa-solid fa-mug-hot text-white "></i>The coffee house
+            </h1>
+
+            <div class=" flex flex-wrap justify-center gap-4 md:gap-6 text-white">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Menu</a>
+                <a href="#">Gallery</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class=" flex gap-5 text-white text-xl">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+
+
+         <hr class="border-white/30 my-4">
+
+        <p class="text-center text-white text-sm">
+         © 2026 The Coffee House. All Rights Reserved.
+        </p>
+
+    </div>
+
+
+
+</section>
+
+</body>
+</html>
